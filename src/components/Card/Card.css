@@ -1,0 +1,37 @@
+.card {
+  background-color: #111;
+  color: #eee;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 1rem;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media screen and (max-width: 750px) {
+  .card {
+    width: 250px;
+  }
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.6);
+}
+
+.card-name {
+  color: #f0c040;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.card-alias {
+  font-style: italic;
+  color: #ccc;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  margin: 0.25rem 0;
+}

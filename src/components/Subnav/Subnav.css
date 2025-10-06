@@ -1,0 +1,43 @@
+.subnav {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background-color: #1a1a1a;
+  color: #eee;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.subnav-filter {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+}
+
+.subnav-filter label {
+  margin-bottom: 0.25rem;
+}
+
+.subnav select {
+  padding: 0.3rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background-color: #222;
+  color: #eee;
+  cursor: pointer;
+}
+
+.subnav-reset {
+  padding: 0.4rem 0.8rem;
+  background-color: #333;
+  border: 1px solid #444;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #eee;
+  align-self: flex-end;
+}
+
+.subnav-reset:hover {
+  background-color: #444;
+}

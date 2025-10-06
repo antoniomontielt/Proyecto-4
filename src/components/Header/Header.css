@@ -1,0 +1,39 @@
+.header {
+  width: 100%;
+  background-color: var(--card-bg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  color: var(--accent-color);
+  margin: 0;
+}
+
+.header-search {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+}
+
+@media screen and (max-width: 750px) {
+  .header-search {
+    width: 50%;
+  }
+   .header-search::placeholder {
+    font-size: 12px;
+   }
+
+   .header h1 {
+    font-size: 1.4rem;
+   }
+}
